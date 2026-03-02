@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Temp files
+temp_audit_video.mp4
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
